@@ -163,3 +163,4 @@ variable>` (`externalIntegration.buildContainerDescriptor.js`); local days
 - **Estimated actuals left out** of milestone 1: one more call per site and
   day (Home Assistant's dampening uses them), taken from 5 downloads a day
   with two sites. See milestone 3.
+- Logo (2026-12-09): permitted. Official logo (white version for a dark card) from the footer of https://solcast.com (Solcast_logo.svg); https://solcast.com/terms-of-use has no logo clause. Owner Solar and Storage Modelling Pty Ltd read in those terms.

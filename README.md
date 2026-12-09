@@ -112,5 +112,6 @@ repository in the Gladys store.
 
 ## License
 
-Apache-2.0. Solcast is a trademark of its owner; this project is not
-affiliated with Solcast.
+Apache-2.0.
+
+Solcast and its logo are trademarks of Solar and Storage Modelling Pty Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Solar and Storage Modelling Pty Ltd or Solcast.

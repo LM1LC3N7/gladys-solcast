@@ -210,5 +210,6 @@ La clé d'API est stockée par Gladys comme un secret (jamais renvoyée au
 navigateur). L'intégration ne l'envoie qu'à `api.solcast.com.au`, dans
 l'en-tête d'autorisation. Elle garde les prévisions, les sites et le
 compteur de requêtes dans son dossier `/data`, avec une empreinte de la clé
-(jamais la clé elle-même). Solcast est une marque de son propriétaire ;
-cette intégration est sans lien avec Solcast.
+(jamais la clé elle-même).
+
+Solcast et son logo sont des marques de Solar and Storage Modelling Pty Ltd. Cette intégration est non officielle, sans lien avec Solar and Storage Modelling Pty Ltd ni avec Solcast, et non approuvée par eux.

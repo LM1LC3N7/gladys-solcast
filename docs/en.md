@@ -187,5 +187,6 @@ the integration only knows its own requests.
 The API key is stored by Gladys as a secret (never sent back to the browser).
 The integration only sends it to `api.solcast.com.au`, in the authorization
 header. It keeps the forecasts, the rooftop sites and the request counter in
-its `/data` folder, with a hash of the key (never the key itself). Solcast is
-a trademark of its owner; this integration is not affiliated with Solcast.
+its `/data` folder, with a hash of the key (never the key itself).
+
+Solcast and its logo are trademarks of Solar and Storage Modelling Pty Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Solar and Storage Modelling Pty Ltd or Solcast.
